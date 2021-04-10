@@ -46,7 +46,7 @@ These patch branches were essentially reverse-engineered from our current hubs/m
 - You'll notice that the last patch branch contains some individual commits. These commits were part of larger merges and never had a PR of their own.
 - You'll also notice that there are gaps in the list of PRs in the final patch branch. In some cases, the final set of changes in our current hubs/master branch ended up obsoleting or overriding older PRs. As noted in the last upgrade PR, we have reverted older changes to GLTFLoader and GLTFExporter and have also reverted multiview changes. That explains some of the missing PRs.
 - One anomaly I came across is that the ImageBitmapLoader changes in [#21](https://github.com/MozillaReality/three.js/pull/21) seem to have gone missing. It's unclear if they were deliberately removed, or accidentally lost.
-- What's important with these patch branches is that the final branch matches what's currently in hubs/master. (This is not quite true because I omitted some minor mechanical changes, formatting changes, and changes that can be generated with the final build step, but it is generally correct).
+- What's important with these patch branches is that the final branch matches what's currently in hubs/master. (This is [not quite true](https://github.com/MozillaReality/three.js/compare/patch-005-misc..hubs/master) because I omitted some minor mechanical changes, formatting changes, and changes that can be generated with the final build step, but it is generally correct).
 - We can also just decide to use the patch branches I created here as informative sources for inspection, and just start with the existing hubs/master branch and adopt one of the strategies below.
 
 ## Strategies for continued maintenance of these changes
