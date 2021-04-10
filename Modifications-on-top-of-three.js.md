@@ -74,7 +74,7 @@ base ──┤                    ├──► integration
 In this approach, we start with a base tag/branch from upstream, but instead of having each branch be independent of each other, we chain the branches such they build on top of each other in a particular order. The final patch branch effectively becomes the integration branch that we use in Hubs. When we want to upgrade three.js, we start by merging the upgrade into the first patch in the chain and merge forwards through the chain until we get to the final patch branch. Any new patches will build on top of the last patch branch. The benefit of this approach is that we should only have to worry about merge conflicts between patch branches once per branch, however we would still need to update each branch starting from the base on the next upgrade.
 
 ```
-base ──► patch-001-foo ──► patch-002-bar ──► patch-003-baz ──► patch-004-fiz ──► integration
+base ──► patch-001-foo ──► patch-002-bar ──► patch-003-baz ──► patch-004-fiz
 ```
 
 ### Chained patch branches, chained updates
@@ -83,5 +83,5 @@ Drawing from the previous strategy, this approach avoids having to upgrade the p
 
 
 ```
-base ──► patch-001-foo ──► patch-002-bar ──► patch-003-baz ──► patch-004-fiz ──► upgrade ──► patch-005-buz ──► integration
+base ──► patch-001-foo ──► patch-002-bar ──► patch-003-baz ──► patch-004-fiz ──► upgrade ──► patch-005-buz
 ```
